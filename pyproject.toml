@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "subtitld-addon-translate-offline"
+version = "0.1.0"
+description = "Subtitld add-on: fully offline translation via CTranslate2 + SentencePiece"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [
+    { name = "Subtitld", email = "jbopen@gmail.com" },
+]
+requires-python = ">=3.10"
+dependencies = [
+    "ctranslate2>=4.0,<5",
+    "sentencepiece>=0.2.0",
+]
+
+[project.optional-dependencies]
+build = [
+    "pyinstaller>=6.0",
+]
+dev = [
+    "pytest>=7.4",
+]
+
+[project.scripts]
+translate-offline-addon = "translate_offline.__main__:main"
+
+[tool.setuptools]
+packages = ["translate_offline"]
