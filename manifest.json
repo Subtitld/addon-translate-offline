@@ -10,7 +10,8 @@
   "executable": "translate-offline-addon/translate-offline-addon",
   "protocol": 1,
   "startup_timeout_sec": 30,
-  "platforms": ["linux", "macos", "windows"],
+  "platforms": ["linux", "macos", "windows", "haiku"],
+  "haiku_packages": ["python3.14", "numpy_python3.14", "ctranslate2_python3.14", "sentencepiece_python3.14"],
   "tasks": ["translate.text"],
   "languages": [
     "en", "pt", "es", "fr", "de", "it", "nl", "ru", "uk", "pl",
