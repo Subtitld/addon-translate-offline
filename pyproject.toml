@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "subtitld-addon-translate-offline"
-version = "0.1.0"
+version = "26.11.1"
 description = "Subtitld add-on: fully offline translation via CTranslate2 + SentencePiece"
 readme = "README.md"
 license = { text = "MIT" }

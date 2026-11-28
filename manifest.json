@@ -1,7 +1,7 @@
 {
   "manifest_version": 1,
   "id": "translate-offline",
-  "version": "0.1.0",
+  "version": "26.11.1",
   "display_name": "Offline Translate (CTranslate2)",
   "summary": "Fully offline subtitle translation using small per-language-pair NMT models (OPUS-MT via CTranslate2). No cloud, no API key, no rate limits; models download once on first use, then run locally on CPU.",
   "author": "Subtitld",
