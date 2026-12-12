@@ -20,6 +20,15 @@ in the Import panel (default en-US); the target is your chosen language.
 First translation of a new language pair downloads its model (needs network once);
 subsequent translations are fully offline and fast (~0.3 s/line on CPU).
 
+### Glossary terms and context
+
+Subtitld can tell an engine the project's glossary terms in each line and the
+subtitles around it (the `glossary` and `context` params of `translate.text`),
+but only when the engine's manifest lists them in `"features"`. These OPUS-MT
+models translate one sentence at a time and cannot be steered, so this add-on
+does not list them and is sent the line alone. Subtitld still uses the
+translation memory's exact matches before asking it.
+
 ## Supported languages
 
 Any pair for which an OPUS/Argos model exists (English, Portuguese, Spanish, French,

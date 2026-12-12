@@ -16,6 +16,9 @@ Wire protocol (one JSON object per line):
   host -> add-on : {"type":"shutdown"}
 
 stderr is free-form logging; stdout carries only protocol frames.
+
+The manifest lists no "features", so Subtitld sends no `glossary` or
+`context` params; any it sent would be ignored here.
 """
 
 import io
